@@ -28,27 +28,6 @@ export const imprintContent: LegalContent = {
   title: { ar: "البيانات القانونية", en: "Legal Notice / Mentions Légales" },
   sections: [
     {
-      heading: { ar: "هوية الناشر", en: "Publisher Identity" },
-      body: {
-        ar: "اسم الشركة: Max News DZ SARL\nالشكل القانوني: شركة ذات مسؤولية محدودة (SARL)\nرأس المال الاجتماعي: 1.000.000 دج\nرقم السجل التجاري: 16/00-1234567 B 24\nرقم التعريف الجبائي (NIF): 002416123456789\nالعنوان: شارع ديدوش مراد، 16000 الجزائر العاصمة، الجزائر",
-        en: "Company name: Max News DZ SARL\nLegal form: Limited Liability Company (SARL)\nShare capital: 1,000,000 DZD\nCommercial registry: 16/00-1234567 B 24\nTax ID (NIF): 002416123456789\nAddress: Didouche Mourad Street, 16000 Algiers, Algeria",
-      },
-    },
-    {
-      heading: { ar: "مدير النشر", en: "Director of Publication" },
-      body: {
-        ar: "السيد أحمد علي، المسؤول مدنياً وجزائياً عن جميع المحتويات المنشورة على الموقع، طبقاً للقانون العضوي رقم 12-05 المؤرخ في 12 جانفي 2012 المتعلق بالإعلام.",
-        en: "Mr. Ahmed Ali, civilly and criminally responsible for all content published on the site, in accordance with Organic Law No. 12-05 of January 12, 2012 on Information.",
-      },
-    },
-    {
-      heading: { ar: "الاتصال", en: "Contact" },
-      body: {
-        ar: "البريد الإلكتروني: contact@maxnews.dz\nالهاتف: +213 (0) 21 00 00 00\nالاستفسارات التحريرية: redaction@maxnews.dz",
-        en: "Email: contact@maxnews.dz\nPhone: +213 (0) 21 00 00 00\nEditorial inquiries: redaction@maxnews.dz",
-      },
-    },
-    {
       heading: { ar: "الاستضافة", en: "Hosting Provider" },
       body: {
         ar: "يستضاف الموقع لدى مزود خدمات سحابية متوافق مع المعايير الدولية للأمن وحماية البيانات.",
