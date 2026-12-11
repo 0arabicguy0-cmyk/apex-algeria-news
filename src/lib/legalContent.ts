@@ -37,8 +37,8 @@ export const imprintContent: LegalContent = {
     {
       heading: { ar: "مدير النشر", en: "Director of Publication" },
       body: {
-        ar: "السيد أحمد بن عمر، المسؤول مدنياً وجزائياً عن جميع المحتويات المنشورة على الموقع، طبقاً للقانون العضوي رقم 12-05 المؤرخ في 12 جانفي 2012 المتعلق بالإعلام.",
-        en: "Mr. Ahmed Benamar, civilly and criminally responsible for all content published on the site, in accordance with Organic Law No. 12-05 of January 12, 2012 on Information.",
+        ar: "السيد أحمد علي، المسؤول مدنياً وجزائياً عن جميع المحتويات المنشورة على الموقع، طبقاً للقانون العضوي رقم 12-05 المؤرخ في 12 جانفي 2012 المتعلق بالإعلام.",
+        en: "Mr. Ahmed Ali, civilly and criminally responsible for all content published on the site, in accordance with Organic Law No. 12-05 of January 12, 2012 on Information.",
       },
     },
     {
